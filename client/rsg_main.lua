@@ -177,7 +177,7 @@ if Config.Framework == 'RSG' then
             if current_district then
                 if not IsEntityInWater(PlayerPedId()) then 
                     lib.notify({ title = 'You\'re not in any river!', type = 'error', duration = 3000 })
-                    working = false;
+                    isWorking = false;
                     return 
                 end         
                 if lib.progressBar({
@@ -203,6 +203,7 @@ if Config.Framework == 'RSG' then
                 end
             else
                 lib.notify({ title = 'You\'re not at any river!', type = 'error', duration = 3000 })
+				isWorking = false
             end
         else
             lib.notify({ title = 'You\'re already doing something!', type = 'error', duration = 3000 })
